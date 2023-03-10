@@ -34,7 +34,7 @@ Here the scripts and procedures are elaborated upon. I though a wiki would be ea
 
 ### Filtering by length of span (length-filter.py)
 
-* [Filtering by Whole-span length](https://github.com/kilicaliisildayancan/multi-GPCR/tree/main/scripts/filtering/length-filter.py)
+* [Filtering by span length](https://github.com/kilicaliisildayancan/multi-GPCR/tree/main/scripts/filtering/length-filter.py)
 
 ## Identifying high-scoring hits
 
