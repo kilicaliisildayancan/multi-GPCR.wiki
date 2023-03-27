@@ -66,12 +66,28 @@ Here the scripts and procedures are elaborated upon. I though a wiki would be ea
 
 * [Counting TMs](https://github.com/kilicaliisildayancan/multi-GPCR/blob/main/scripts/filtering/count_tms_from_hmmout.py)
 
-\begin{center}
-\begin{math}\displaystyle{
-LR \cong \frac{\lambda}{2}
-}
-\end{math}
-\end{center}
+Condition for helices
+with a given $h, k$ (hmmfrom, hmmto respectively) and two vectors of TM indices:
+
+$$
+ \begin{bmatrix}
+  TM_{1}\\
+  \vdots \\
+  TM_{7}
+ \end{bmatrix}, 
+$$
+
+where $TM_{n} = (start_{n}, end_{n})$
+
+Thus the condition to see if helices are inside $h, k$ with a tolerance $tol$ is:
+
+$$
+(end_{n} - h \gt tol) \cap (k - start_{n} \gt tol),
+$$
+
+where $1 \le n \le 7$
+
+
 
 # Analyzing taxonomical relationships
 
