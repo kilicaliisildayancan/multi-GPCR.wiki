@@ -67,25 +67,23 @@ Here the scripts and procedures are elaborated upon. I though a wiki would be ea
 * [Counting TMs](https://github.com/kilicaliisildayancan/multi-GPCR/blob/main/scripts/filtering/count_tms_from_hmmout.py)
 
 Condition for helices
-with a given $h, k$ (hmmfrom, hmmto respectively) and two vectors of TM indices:
+with a given $h, k$ (hmmfrom, hmmto respectively) and TM indices:
 
 $$
  \begin{bmatrix}
-  TM_{1}\\
-  \vdots \\
-  TM_{7}
- \end{bmatrix}, 
+  start_{1} & end_{1} \\
+  \vdots & \vdots \\
+  start_{7} & end_{7}
+ \end{bmatrix}
 $$
 
-where $TM_{n} = (start_{n}, end_{n})$
 
-Thus the condition to see if helices are inside $h, k$ with a tolerance $tol$ is:
+Thus to count the helices, we sum over the condition evaluating if helices are inside $h, k$ with a tolerance $tol$ is:
 
 $$
-(end_{n} - h \gt tol) \cap (k - start_{n} \gt tol),
+\sum_{n = 1}^{7}((end_{n} - h \gt tol) \cap (k - start_{n} \gt tol))
 $$
 
-where $1 \le n \le 7$
 
 
 
