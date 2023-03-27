@@ -14,7 +14,7 @@ Here the scripts and procedures are elaborated upon. I though a wiki would be ea
 
 * [Fetch families from GPCRdb](https://github.com/kilicaliisildayancan/multi-GPCR/tree/main/scripts/search/family_alignment_GPCRdb.py)
 
-* [Families from GPCRdb](https://github.com/kilicaliisildayancan/multi-GPCR/tree/main/scripts/)
+* [GPCRdb families](https://github.com/kilicaliisildayancan/multi-GPCR/tree/main/scripts/)
 
 ### Profile building (a3m-to-sto.sh, hmmbuild.sh)
 
@@ -59,6 +59,19 @@ Here the scripts and procedures are elaborated upon. I though a wiki would be ea
 * [Plotting hits to PDF with domain highlights](https://github.com/kilicaliisildayancan/multi-GPCR/blob/main/scripts/plotting/HSPplots/movingAvg_hitVector.py)
 
 # Identifying Classes and functionality
+
+## Counting amount of TM helices from a known HMM profile and HMMSEARCH output
+
+* [GPCRdb families](https://github.com/kilicaliisildayancan/multi-GPCR/tree/main/scripts/)
+
+* [Counting TMs](https://github.com/kilicaliisildayancan/multi-GPCR/blob/main/scripts/filtering/count_tms_from_hmmout.py)
+
+\begin{center}
+\begin{math}\displaystyle{
+LR \cong \frac{\lambda}{2}
+}
+\end{math}
+\end{center}
 
 # Analyzing taxonomical relationships
 
